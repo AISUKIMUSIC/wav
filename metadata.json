@@ -1,0 +1,5 @@
+{
+  "name": "WAVETABLE-X",
+  "description": "A professional-grade wavetable synthesizer running in the browser using WebAudio API and React. Features dual oscillators, filter, modulation matrix, and MIDI support.",
+  "requestFramePermissions": []
+}
